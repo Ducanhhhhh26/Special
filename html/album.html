@@ -11,631 +11,839 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link rel="stylesheet" href="/CSS/ablum.css">
+    <link rel="stylesheet" href="../CSS/ablum.css">
 </head>
 
 <body>
-    <!-- Header -->
-    <header class="d-flex justify-content-between align-items-center py-3 px-4">
-        <div class="d-flex align-items-center">
-            <div class="search-container">
-                <input id="search-input" type="text" class="form-control search-input" placeholder="Search Music Here...">
-                <button id="search-btn" class="btn search-btn">
-                    <i class="bi bi-search"></i>
-                </button>
-            </div>
-            <div class="trending-songs me-4">
-                <span>Trending Songs:</span>
-                <span class="trending-title">Dream your moments, Until I Met You, Gimme</span>
-            </div>
-        </div>
-        <div class="d-flex align-items-center">
-            <div class="language-selector me-4">
-                <span>Languages</span>
-                <i class="bi bi-globe ms-1"></i>
-            </div>
-            <div>
-                <button class="register-btn me-2">Register</button>
-                <button class="login-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
-            </div>
-        </div>
-    </header>
-    <div class="sidebar">
-        <div class="logo"><img src="../assets/images/logo.png.png" alt=""></div>
-        <a href="index.html"><img src="../assets/Image (2).png" alt=""><span class="sidebar-label">Home</span></a>
-        <a href="album.html"><img src="../assets/Image (3).png" alt=""><span class="sidebar-label">Albums</span></a>
-        <a href="artist.html"><img src="../assets/icon.svg fill.png" alt=""><span class="sidebar-label">Artists</span></a>
-            <a href="geres.viewmore.html"><img src="../assets/Image (4).png" alt=""><span class="sidebar-label">Genres</span></a>
-        <a href="top.html"><img src="../assets/Image (5).png" alt=""><span class="sidebar-label">Top Tracks</span></a>
-        <br>
-        <a href="download.html"><img src="../assets/Image (6).png" alt=""><span class="sidebar-label">Downloads</span></a>
-        <a href="Favourite.html"><img src="../assets/Image (7).png" alt=""><span class="sidebar-label">Favourites</span></a>
-        <a href="History.html"><img src="../assets/Image (8).png" alt=""><span class="sidebar-label">History</span></a>
-        <div class="sidebar-chevorn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
-    </div>
-    <div class="container">
-        <div class="d-flex justify-content-between mt-3">
-            <span class="text-featured">Featured Albums</span>
-            <span class="view-more">view more</span>
-        </div>
-        <div class="featured-albums" id="featured-albums">
-            <div class="Featured-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
+    <div class="huge">
+        <!-- Header -->
+        <header class="d-flex justify-content-between align-items-center py-3 px-4">
+            <div class="d-flex align-items-center">
+                <div class="search-container">
+                    <input id="search-input" type="text" class="form-control search-input"
+                        placeholder="Search Music Here...">
+                    <button id="search-btn" class="btn search-btn">
+                        <i class="bi bi-search"></i>
+                    </button>
                 </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Featured-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
+                <div class="trending-songs me-4">
+                    <span>Trending Songs:</span>
+                    <span class="trending-title">Dream your moments, Until I Met You, Gimme</span>
                 </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
             </div>
-            <div class="Featured-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
+            <div class="d-flex align-items-center">
+                <div class="language-selector me-4">
+                    <span>Languages</span>
+                    <i class="bi bi-globe ms-1"></i>
                 </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Featured-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
                 <div>
-                    <h6>Bloodlust</h6>
+                    <button class="register-btn me-2">Register</button>
+                    <button class="login-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
                 </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
             </div>
-            <div class="Featured-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Featured-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
+        </header>
+        <div class="sidebar">
+            <div class="logo"><img src="../assets/images/logo.png.png" alt=""></div>
+            <a href="index.html"><img src="../assets/Image (2).png" alt=""><span class="sidebar-label">Home</span></a>
+            <a href="album.html"><img src="../assets/Image (3).png" alt=""><span class="sidebar-label">Albums</span></a>
+            <a href="artist.html"><img src="../assets/icon.svg fill.png" alt=""><span
+                    class="sidebar-label">Artists</span></a>
+            <a href="geres.viewmore.html"><img src="../assets/Image (4).png" alt=""><span
+                    class="sidebar-label">Genres</span></a>
+            <a href="top.html"><img src="../assets/Image (5).png" alt=""><span class="sidebar-label">Top
+                    Tracks</span></a>
+            <br>
+            <a href="download.html"><img src="../assets/Image (6).png" alt=""><span
+                    class="sidebar-label">Downloads</span></a>
+            <a href="Favourite.html"><img src="../assets/Image (7).png" alt=""><span
+                    class="sidebar-label">Favourites</span></a>
+            <a href="History.html"><img src="../assets/Image (8).png" alt=""><span
+                    class="sidebar-label">History</span></a>
+            <div class="sidebar-chevorn"><a href="#"><i class="fas fa-chevron-right"></i></a></div>
         </div>
 
+        <main>
+            <!-- Featured Albums Section -->
+            <section class="album-section">
+                <div class="section-header">
+                    <div class="text">
+                        <p>Featured Albums</p>
+                    </div>
+                    <a href="#" class="view-more">View All</a>
+                </div>
 
-
-        <div class="d-flex justify-content-between mt-3">
-            <span class="text-trending">Trending Albums</span>
-            <span class="view-more">view more</span>
-        </div>
-        <div class="trending-albums" id="trending-albums">
-            <button id="trending-prev" class="btn btn-sm btn-outline-secondary me-1">
-                <i class="bi bi-chevron-left"></i>
-            </button>
-            <div class="Trending-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Trending-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Trending-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Trending-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Trending-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Trending-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <button id="trending-next" class="btn btn-sm btn-outline-secondary ms-1">
-                <i class="bi bi-chevron-right"></i>
-            </button>
-        </div>
-
-        <div class="d-flex justify-content-between mt-3">
-            <span class="text-top15">top 15 Albums</span>
-        </div>
-        <div class="d-flex justify-content-between mt-3 container top15_albums" id="top15_albums">
-            <div>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                
-            </div>
-            <div>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                
-            </div>
-            <div>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                <hr>
-                <div class="d-flex">
-                    <div>
-                        <h1>01</h1>
-                    </div>
-                    <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
-                    <div>
-                        <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
-                        <p class="text-top">Ava Cornish</p>
-                    </div>
-                    <div class="ms-5 me-3">5:10</div>
-                    <div><i class="bi bi-three-dots"></i></div>
-                </div>
-                
-            </div>
-        </div>
-
-        <div class="d-flex justify-content-between mt-3">
-            <span class="text-Artists">Albums By Artists</span>
-            <span class="view-more">view more</span>
-        </div>
-        <div class="Artists-albums" id="Artists-albums">
-            <div class="Artists-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Artists-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Artists-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Artists-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Artists-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-            <div class="Artists-item">
-                <div><img src="/assets/album1.jpg.png" alt=""></div>
-                <div>
-                    <h6>Bloodlust</h6>
-                </div>
-                <div><span>Ava Cornish & Brian Hill</span></div>
-            </div>
-        </div>
-        <!--  -->
-        <div class="d-flex justify-content-between mt-3">
-            <span class="text-Releases">New Releases</span>
-            <span class="view-more">view more</span>
-        </div>
-        <div id="trending">            
-            <div class="trendingRow">
-                <div class="trendingItem">
-                    <img class="small-img" src="/assets/album1.jpg.png" alt="">
-                    <div class="trackInfo">
-                        <div class="songTitle">Dark Alley Acoustic</div>
-                        <div class="artistName">Ava Cornish</div>
-                    </div>
-                    <div class="songDuration">5:10</div>
-                </div>
-                <div class="trendingItem">
-                    <img class="small-img" src="/assets/album1.jpg.png" alt="">
-                    <div class="trackInfo">
-                        <div class="songTitle">Dark Alley Acoustic</div>
-                        <div class="artistName">Ava Cornish</div>
-                    </div>
-                    <div class="songDuration">5:10</div>
-                </div>
-                <div class="trendingItem">
-                    <img class="small-img" src="/assets/album1.jpg.png" alt="">
-                    <div class="trackInfo">
-                        <div class="songTitle">Dark Alley Acoustic</div>
-                        <div class="artistName">Ava Cornish</div>
-                    </div>
-                    <div class="songDuration">5:10</div>
-                </div>
-                <div class="trendingItem">
-                    <img class="small-img" src="/assets/album1.jpg.png" alt="">
-                    <div class="trackInfo">
-                        <div class="songTitle">Dark Alley Acoustic</div>
-                        <div class="artistName">Ava Cornish</div>
-                    </div>
-                    <div class="songDuration">5:10</div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Music Player -->
-    <div class="music-player">
-        <div class="container-fluid">
-            <div class="row align-items-center">
-                <div class="col-md-3">
-                    <div class="d-flex align-items-center">
-                        <div class="player-album-img">
-                            <img id="img_player" class="small-img " src="/assets/album1.jpg.png" alt="Current Song">
-                        </div>
-                        <div class="player-song-info ms-3">
-                            <h6 id="name_music">Cro Magnon Man</h6>
-                            <p id="name_artist">Mushroom Records</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="player-controls text-center">
-                        <div class="d-flex justify-content-center align-items-center">
-                            <button class="player-btn me-3" id="prev-audio"><i class="bi bi-skip-start-fill"></i></button>
-                            <button class="player-btn play-btn me-3 " id="start-pause" onclick="startstopaudio()"><i class="bi bi-play-fill"></i></button>
-                            <button class="player-btn me-3" id="next-audio"><i class="bi bi-skip-end-fill"></i></button>
-                        </div>
-                        <div class="progress-container mt-2 d-flex align-items-center">
-                            <span class="current-time me-2">1:05</span>
-                            <div class="progress w-100">
-                                <div class="progress-bar" role="progressbar" style="width: 25%"></div>
+                <div class="carousel-wrapper">
+                    <div class="album-grid" id="featured-albums">
+                        <div class="album-card">
+                            <img src="../assets/album1.jpg.png" alt="Bloodlust Album">
+                            <div class="album-info">
+                                <h6>Bloodlust</h6>
+                                <span>Ava Cornish & Brian Hill</span>
                             </div>
-                            <span class="total-time ms-2">4:00</span>
+                        </div>
+
+                        <div class="album-card">
+                            <img src="../assets/album2.jpg.png" alt="Time Flies Album">
+                            <div class="album-info">
+                                <h6>Time Flies</h6>
+                                <span>Ava Cornish & Brian Hill</span>
+                            </div>
+                        </div>
+
+                        <div class="album-card">
+                            <img src="../assets/album3.jpg.png" alt="Midnight Album">
+                            <div class="album-info">
+                                <h6>Midnight Dreams</h6>
+                                <span>Alex Turner</span>
+                            </div>
+                        </div>
+
+                        <div class="album-card">
+                            <img src="../assets/album4.jpg.png" alt="Summer Vibes Album">
+                            <div class="album-info">
+                                <h6>Summer Vibes</h6>
+                                <span>Sarah Johnson</span>
+                            </div>
+                        </div>
+
+                        <div class="album-card">
+                            <img src="../assets/album5.jpg.png" alt="Ocean Waves Album">
+                            <div class="album-info">
+                                <h6>Ocean Waves</h6>
+                                <span>Coastal Sounds</span>
+                            </div>
+                        </div>
+
+                        <div class="album-card">
+                            <img src="../assets/album6.jpg.png" alt="City Nights Album">
+                            <div class="album-info">
+                                <h6>City Nights</h6>
+                                <span>Urban Rhythms</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button><i class="fas fa-chevron-left"></i></button>
+                        <button><i class="fas fa-chevron-right"></i></button>
+                    </div>
+            </section>
+
+            <!-- Popular Albums Grid Section -->
+            <section class="album-section2">
+                <div class="text">
+                    <p>Popular Albums</p>
+                </div>
+
+                <div class="album-grid2">
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album1.jpg.png" alt="Album Cover">
+                            <p>Bloodlust</p>
+                            <span>Ava Cornish</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album2.jpg.png" alt="Album Cover">
+                            <p>Time Flies</p>
+                            <span>Brian Hill</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album3.jpg.png" alt="Album Cover">
+                            <p>Midnight Dreams</p>
+                            <span>Alex Turner</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album4.jpg.png" alt="Album Cover">
+                            <p>Summer Vibes</p>
+                            <span>Sarah Johnson</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album5.jpg.png" alt="Album Cover">
+                            <p>Ocean Waves</p>
+                            <span>Coastal Sounds</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album6.jpg.png" alt="Album Cover">
+                            <p>City Nights</p>
+                            <span>Urban Rhythms</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album1.jpg.png" alt="Album Cover">
+                            <p>Jazz Lounge</p>
+                            <span>Smooth Jazz Band</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album2.jpg.png" alt="Album Cover">
+                            <p>Rock Anthems</p>
+                            <span>Thunder Strike</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album3.jpg.png" alt="Album Cover">
+                            <p>Electronic Beats</p>
+                            <span>Digital Pulse</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album4.jpg.png" alt="Album Cover">
+                            <p>Acoustic Sessions</p>
+                            <span>Mountain Folk</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album5.jpg.png" alt="Album Cover">
+                            <p>Hip Hop Chronicles</p>
+                            <span>Street Poets</span>
+                        </div>
+                    </div>
+                    <div class="album-item">
+                        <div class="album-card2">
+                            <img src="../assets/album6.jpg.png" alt="Album Cover">
+                            <p>Classical Harmony</p>
+                            <span>Symphony Orchestra</span>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-3">
-                    <div class="player-options d-flex justify-content-end align-items-center">
-                        <button class="player-option-btn me-3" id="volume"><i class="bi bi-volume-up"></i></button>
-                        <button class="player-option-btn me-3 favorite" id="favorite"><i class="bi bi-heart"></i></button>
-                        <button class="player-option-btn"><i class="bi bi-arrow-down-circle"></i></button>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <div class="logo">M</div>
+                    <h1>Music Streaming</h1>
+                </div>
+                <div class="footer-column">
+                    <h3>Product</h3>
+                    <p><a href="#">Download</a></p>
+                    <p><a href="#">Pricing</a></p>
+                    <p><a href="#">Locations</a></p>
+                    <p><a href="#">Server</a></p>
+                    <p><a href="#">Countries</a></p>
+                    <p><a href="#">Blog</a></p>
+                </div>
+                <div class="footer-column">
+                    <h3>Engage</h3>
+                    <p><a href="#">Music Streaming?</a></p>
+                    <p><a href="#">FAQ</a></p>
+                    <p><a href="#">Tutorials</a></p>
+                    <p><a href="#">About Us</a></p>
+                    <p><a href="#">Privacy Policy</a></p>
+                    <p><a href="#">Terms of Service</a></p>
+                </div>
+                <div class="footer-column">
+                    <h3>Earn Money</h3>
+                    <p><a href="#">Affiliate</a></p>
+                    <p><a href="#">Become Partner</a></p>
+                    <div class="app-links">
+                        <img src="../assets/app_store.jpg.png" alt="App Store">
+                        <img src="../assets/google_play.jpg.png" alt="Google Play">
                     </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <p>Get the freshest Music Streaming news</p>
+                    <div class="subscribe-form">
+                        <input type="email" placeholder="Your email">
+                        <button>Subscribe</button>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="icon-social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="icon-social"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="icon-social"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@musicstreaming.com</p>
+                        <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;2025Music Streaming. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div> <!-- End of huge container -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="../js/albums.js"></script>
+</body>
+
+</html>
+<div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
+<div>
+    <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
+    <p class="text-top">Ava Cornish</p>
+</div>
+<div class="ms-5 me-3">5:10</div>
+<div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>01</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img lazy-img" data-src="../assets/album1.jpg.png" alt="Blinding Lights">
+    </div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Blinding Lights</p>
+        <p class="text-top">The Weeknd</p>
+    </div>
+    <div class="ms-5 me-3">3:20</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>02</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img lazy-img" data-src="../assets/album2.jpg.png" alt="Watermelon Sugar">
+    </div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Watermelon Sugar</p>
+        <p class="text-top">Harry Styles</p>
+    </div>
+    <div class="ms-5 me-3">2:54</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>03</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img" src="../assets/album3.jpg.png" alt=""></div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Levitating</p>
+        <p class="text-top">Dua Lipa</p>
+    </div>
+    <div class="ms-5 me-3">3:23</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>04</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img" src="../assets/album4.jpg.png" alt=""></div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Good 4 U</p>
+        <p class="text-top">Olivia Rodrigo</p>
+    </div>
+    <div class="ms-5 me-3">2:58</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>05</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img" src="../assets/album5.jpg.png" alt=""></div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Stay</p>
+        <p class="text-top">The Kid LAROI, Justin Bieber</p>
+    </div>
+    <div class="ms-5 me-3">2:21</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>06</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img" src="../assets/album6.jpg.png" alt=""></div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Bad Habits</p>
+        <p class="text-top">Ed Sheeran</p>
+    </div>
+    <div class="ms-5 me-3">3:51</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>07</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img" src="../assets/song1.jpg.png" alt=""></div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Montero</p>
+        <p class="text-top">Lil Nas X</p>
+    </div>
+    <div class="ms-5 me-3">2:17</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+<hr>
+<div class="d-flex align-items-center">
+    <div style="width: 40px;">
+        <h1>08</h1>
+    </div>
+    <div class="divimg mx-3"><img class="small-img" src="../assets/song2.jpg.png" alt=""></div>
+    <div class="flex-grow-1">
+        <p style="margin-bottom: 0px;" class="text-top">Drivers License</p>
+        <p class="text-top">Olivia Rodrigo</p>
+    </div>
+    <div class="ms-5 me-3">4:02</div>
+    <div><i class="bi bi-three-dots"></i></div>
+</div>
+
+</div>
+<div>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>09</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/song3.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">Peaches</p>
+            <p class="text-top">Justin Bieber ft. Daniel Caesar</p>
+        </div>
+        <div class="ms-5 me-3">3:18</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <hr>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>10</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/song4.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">Industry Baby</p>
+            <p class="text-top">Lil Nas X, Jack Harlow</p>
+        </div>
+        <div class="ms-5 me-3">3:32</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <hr>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>11</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/song5.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">Shivers</p>
+            <p class="text-top">Ed Sheeran</p>
+        </div>
+        <div class="ms-5 me-3">3:27</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <hr>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>12</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/song6.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">Heat Waves</p>
+            <p class="text-top">Glass Animals</p>
+        </div>
+        <div class="ms-5 me-3">3:58</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <hr>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>13</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/r_music1.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">Ghost</p>
+            <p class="text-top">Justin Bieber</p>
+        </div>
+        <div class="ms-5 me-3">2:31</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <hr>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>14</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/img8.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">Anti-Hero</p>
+            <p class="text-top">Taylor Swift</p>
+        </div>
+        <div class="ms-5 me-3">3:20</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <hr>
+    <div class="d-flex align-items-center">
+        <div style="width: 40px;">
+            <h1>15</h1>
+        </div>
+        <div class="divimg mx-3"><img class="small-img" src="../assets/album9.jpg.png" alt=""></div>
+        <div class="flex-grow-1">
+            <p style="margin-bottom: 0px;" class="text-top">As It Was</p>
+            <p class="text-top">Harry Styles</p>
+        </div>
+        <div class="ms-5 me-3">2:47</div>
+        <div><i class="bi bi-three-dots"></i></div>
+    </div>
+    <div>
+        <div class="d-flex">
+            <div>
+                <h1>01</h1>
+            </div>
+            <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
+            <div>
+                <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
+                <p class="text-top">Ava Cornish</p>
+            </div>
+            <div class="ms-5 me-3">5:10</div>
+            <div><i class="bi bi-three-dots"></i></div>
+        </div>
+        <hr>
+        <div class="d-flex">
+            <div>
+                <h1>01</h1>
+            </div>
+            <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
+            <div>
+                <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
+                <p class="text-top">Ava Cornish</p>
+            </div>
+            <div class="ms-5 me-3">5:10</div>
+            <div><i class="bi bi-three-dots"></i></div>
+        </div>
+        <hr>
+        <div class="d-flex">
+            <div>
+                <h1>01</h1>
+            </div>
+            <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
+            <div>
+                <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
+                <p class="text-top">Ava Cornish</p>
+            </div>
+            <div class="ms-5 me-3">5:10</div>
+            <div><i class="bi bi-three-dots"></i></div>
+        </div>
+        <hr>
+        <div class="d-flex">
+            <div>
+                <h1>01</h1>
+            </div>
+            <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
+            <div>
+                <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
+                <p class="text-top">Ava Cornish</p>
+            </div>
+            <div class="ms-5 me-3">5:10</div>
+            <div><i class="bi bi-three-dots"></i></div>
+        </div>
+        <hr>
+        <div class="d-flex">
+            <div>
+                <h1>01</h1>
+            </div>
+            <div class="divimg mx-3"><img class="small-img" src="/assets/album1.jpg.png" alt=""></div>
+            <div>
+                <p style="margin-bottom: 0px;" class="text-top">Until I Met You</p>
+                <p class="text-top">Ava Cornish</p>
+            </div>
+            <div class="ms-5 me-3">5:10</div>
+            <div><i class="bi bi-three-dots"></i></div>
+        </div>
+
+    </div>
+</div>
+
+<div class="d-flex justify-content-between mt-3">
+    <span class="text-Artists">Albums By Artists</span>
+    <span class="view-more">view more</span>
+</div>
+<div class="Artists-albums" id="Artists-albums">
+    <div class="Artists-item">
+        <div><img src="/assets/album1.jpg.png" alt=""></div>
+        <div>
+            <h6>Bloodlust</h6>
+        </div>
+        <div><span>Ava Cornish & Brian Hill</span></div>
+    </div>
+    <div class="Artists-item">
+        <div><img src="/assets/album1.jpg.png" alt=""></div>
+        <div>
+            <h6>Bloodlust</h6>
+        </div>
+        <div><span>Ava Cornish & Brian Hill</span></div>
+    </div>
+    <div class="Artists-item">
+        <div><img src="/assets/album1.jpg.png" alt=""></div>
+        <div>
+            <h6>Bloodlust</h6>
+        </div>
+        <div><span>Ava Cornish & Brian Hill</span></div>
+    </div>
+    <div class="Artists-item">
+        <div><img src="/assets/album1.jpg.png" alt=""></div>
+        <div>
+            <h6>Bloodlust</h6>
+        </div>
+        <div><span>Ava Cornish & Brian Hill</span></div>
+    </div>
+    <div class="Artists-item">
+        <div><img src="/assets/album1.jpg.png" alt=""></div>
+        <div>
+            <h6>Bloodlust</h6>
+        </div>
+        <div><span>Ava Cornish & Brian Hill</span></div>
+    </div>
+    <div class="Artists-item">
+        <div><img src="/assets/album1.jpg.png" alt=""></div>
+        <div>
+            <h6>Bloodlust</h6>
+        </div>
+        <div><span>Ava Cornish & Brian Hill</span></div>
+    </div>
+</div>
+<!--  -->
+<div class="d-flex justify-content-between mt-3">
+    <span class="text-Releases">New Releases</span>
+    <span class="view-more">view more</span>
+</div>
+<div id="trending">
+    <div class="trendingRow">
+        <div class="trendingItem">
+            <img class="small-img" src="/assets/album1.jpg.png" alt="">
+            <div class="trackInfo">
+                <div class="songTitle">Dark Alley Acoustic</div>
+                <div class="artistName">Ava Cornish</div>
+            </div>
+            <div class="songDuration">5:10</div>
+        </div>
+        <div class="trendingItem">
+            <img class="small-img" src="/assets/album1.jpg.png" alt="">
+            <div class="trackInfo">
+                <div class="songTitle">Dark Alley Acoustic</div>
+                <div class="artistName">Ava Cornish</div>
+            </div>
+            <div class="songDuration">5:10</div>
+        </div>
+        <div class="trendingItem">
+            <img class="small-img" src="/assets/album1.jpg.png" alt="">
+            <div class="trackInfo">
+                <div class="songTitle">Dark Alley Acoustic</div>
+                <div class="artistName">Ava Cornish</div>
+            </div>
+            <div class="songDuration">5:10</div>
+        </div>
+        <div class="trendingItem">
+            <img class="small-img" src="/assets/album1.jpg.png" alt="">
+            <div class="trackInfo">
+                <div class="songTitle">Dark Alley Acoustic</div>
+                <div class="artistName">Ava Cornish</div>
+            </div>
+            <div class="songDuration">5:10</div>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- Music Player -->
+<div class="music-player">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-md-3">
+                <div class="d-flex align-items-center">
+                    <div class="player-album-img">
+                        <img id="img_player" class="small-img " src="/assets/album1.jpg.png" alt="Current Song">
+                    </div>
+                    <div class="player-song-info ms-3">
+                        <h6 id="name_music">Cro Magnon Man</h6>
+                        <p id="name_artist">Mushroom Records</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="player-controls text-center">
+                    <div class="d-flex justify-content-center align-items-center">
+                        <button class="player-btn me-3" id="prev-audio"><i class="bi bi-skip-start-fill"></i></button>
+                        <button class="player-btn play-btn me-3 " id="start-pause" onclick="startstopaudio()"><i
+                                class="bi bi-play-fill"></i></button>
+                        <button class="player-btn me-3" id="next-audio"><i class="bi bi-skip-end-fill"></i></button>
+                    </div>
+                    <div class="progress-container mt-2 d-flex align-items-center">
+                        <span class="current-time me-2">1:05</span>
+                        <div class="progress w-100">
+                            <div class="progress-bar" role="progressbar" style="width: 25%"></div>
+                        </div>
+                        <span class="total-time ms-2">4:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="player-options d-flex justify-content-end align-items-center">
+                    <button class="player-option-btn me-3" id="volume"><i class="bi bi-volume-up"></i></button>
+                    <button class="player-option-btn me-3 favorite" id="favorite"><i class="bi bi-heart"></i></button>
+                    <button class="player-option-btn"><i class="bi bi-arrow-down-circle"></i></button>
                 </div>
             </div>
         </div>
     </div>
-    <footer class="footer">
-        <!-- Logo -->
-        <div class="footer-logo">
-            <img src="/assets/open_logo.png.png" alt="">
+</div>
+<footer class="footer">
+    <!-- Logo -->
+    <div class="footer-logo">
+        <img src="/assets/open_logo.png.png" alt="">
+    </div>
+
+    <!-- Footer Columns -->
+    <div class="footer-container">
+        <!-- Column 1: Miraculous Music Station -->
+        <div class="footer-column">
+            <h3>Miraculous Music Station</h3>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat Duis aute irure dolor.
+            </p>
         </div>
 
-        <!-- Footer Columns -->
-        <div class="footer-container">
-            <!-- Column 1: Miraculous Music Station -->
-            <div class="footer-column">
-                <h3>Miraculous Music Station</h3>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                    laboris nisi ut aliquip ex ea commodo consequat Duis aute irure dolor.
-                </p>
-            </div>
-
-            <!-- Column 2: Download Our App -->
-            <div class="footer-column">
-                <h3>Download Our App</h3>
-                <p>Go Mobile with our app. Listen to your favourite songs at just one click. Download Now!</p>
-                <div class="app-links">
-                    <a href="#"><img src="/assets/google_play.jpg.png" alt=""></a>
-                    <a href="#"><img src="/assets/app_store.jpg.png" alt=""></a>
-                    <a href="#"><img src="/assets/windows.jpg.png" alt=""></a>
-                </div>
-            </div>
-
-            <!-- Column 3: Subscribe -->
-            <div class="footer-column">
-                <h3>Subscribe</h3>
-                <p>Subscribe to the newsletter and get the latest updates and offers.</p>
-                <form class="subscribe-form">
-                    <input type="text" placeholder="Enter Your Name">
-                    <input type="email" placeholder="Enter Your Email">
-                    <button type="submit">Sign Me Up</button>
-                </form>
-            </div>
-
-            <!-- Column 4: Contact Us -->
-            <div class="footer-column">
-                <h3>Contact Us</h3>
-                <div class="contact-info ">
-                    <div class="d-flex">
-                        <div class="icon-social me-3 w-25">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <p>Call Us:
-                             (+84) 393-189-244, (+84) 373-249-177</p>
-                    </div>
-                    <div class="d-flex">
-                        <div class="icon-social me-3 w-25"><i class="fas fa-envelope"></i></div> 
-                        <p>Email Us:
-                            ducanhcualo2403@gmail.com, ducanhcl739@gmail.com</p>
-                    </div>
-                    <div class="d-flex">
-                        <div class="icon-social  me-3 "><i class="fas fa-map-marker-alt"></i></div>
-                        <p>Walk In: 
-                            F8 Thực tiễn PTIT Ngọc Trục Hà Đông Hà Nội</p> 
-                    </div>
-                </div>
-                <div class="social-links">
-                    <h3>Follow Us</h3>
-                    <div class="d-flex ">
-                        <div class="icon-social me-3">
-                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        </div>
-                        <div class="icon-social me-3">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        </div>
-                        <div class="icon-social me-3">
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                        </div>
-                        <div class="icon-social me-3">
-                            <a href="#"><i class="fab fa-google-plus-g"></i></a>
-                        </div>
-
-                    </div>
-                </div>
+        <!-- Column 2: Download Our App -->
+        <div class="footer-column">
+            <h3>Download Our App</h3>
+            <p>Go Mobile with our app. Listen to your favourite songs at just one click. Download Now!</p>
+            <div class="app-links">
+                <a href="#"><img src="/assets/google_play.jpg.png" alt=""></a>
+                <a href="#"><img src="/assets/app_store.jpg.png" alt=""></a>
+                <a href="#"><img src="/assets/windows.jpg.png" alt=""></a>
             </div>
         </div>
 
-        <!-- Footer Bottom -->
-        <div class="footer-bottom">
-            <p>Copyright © 2022 The Miraculous Music Template. All Rights Reserved.</p>
+        <!-- Column 3: Subscribe -->
+        <div class="footer-column">
+            <h3>Subscribe</h3>
+            <p>Subscribe to the newsletter and get the latest updates and offers.</p>
+            <form class="subscribe-form">
+                <input type="text" placeholder="Enter Your Name">
+                <input type="email" placeholder="Enter Your Email">
+                <button type="submit">Sign Me Up</button>
+            </form>
         </div>
-    </footer>
-    <section class="modalLogin">
-        <div>
-          <img src="../assets/headphones 1.png" alt="Headphones" style="width:446px; height:446px;">
-          <form action="" class="formLogin">
+
+        <!-- Column 4: Contact Us -->
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <div class="contact-info ">
+                <div class="d-flex">
+                    <div class="icon-social me-3 w-25">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <p>Call Us:
+                        (+84) 393-189-244, (+84) 373-249-177</p>
+                </div>
+                <div class="d-flex">
+                    <div class="icon-social me-3 w-25"><i class="fas fa-envelope"></i></div>
+                    <p>Email Us:
+                        ducanhcualo2403@gmail.com, ducanhcl739@gmail.com</p>
+                </div>
+                <div class="d-flex">
+                    <div class="icon-social  me-3 "><i class="fas fa-map-marker-alt"></i></div>
+                    <p>Walk In:
+                        F8 Thực tiễn PTIT Ngọc Trục Hà Đông Hà Nội</p>
+                </div>
+            </div>
+            <div class="social-links">
+                <h3>Follow Us</h3>
+                <div class="d-flex ">
+                    <div class="icon-social me-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                    <div class="icon-social me-3">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="icon-social me-3">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <div class="icon-social me-3">
+                        <a href="#"><i class="fab fa-google-plus-g"></i></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>Copyright © 2022 The Miraculous Music Template. All Rights Reserved.</p>
+    </div>
+</footer>
+<section class="modalLogin">
+    <div>
+        <img src="../assets/headphones 1.png" alt="Headphones" style="width:446px; height:446px;">
+        <form action="" class="formLogin">
             <h3>Login / Sign In</h3>
             <input type="text" id="email" name="email" placeholder="Enter Your Email">
             <input type="password" id="password" name="password" placeholder="Enter Your Password">
             <div class="checkbox-forgot">
-              <aside>
-                <input type="checkbox" name="checkbox" id="checkbox">
-                <label for="checkbox">Keep Me Sign In</label>
-              </aside>
-              <aside>
-                <p>Forgot password?</p>
-              </aside>
+                <aside>
+                    <input type="checkbox" name="checkbox" id="checkbox">
+                    <label for="checkbox">Keep Me Sign In</label>
+                </aside>
+                <aside>
+                    <p>Forgot password?</p>
+                </aside>
             </div>
             <div class="button">
-              <button type="submit">Login</button>
+                <button type="submit">Login</button>
             </div>
             <p>Don't Have An Account? <a href="">Register Here</a></p>
-          </form>
-        </div>
-      </section>
-    
-    
-     <!-- Nút mở modal Register -->
-    
-    <!-- Modal Register -->
-    <section class="modalRegister">
-      <div>
+        </form>
+    </div>
+</section>
+
+
+<!-- Nút mở modal Register -->
+
+<!-- Modal Register -->
+<section class="modalRegister">
+    <div>
         <img src="../assets/headphones 1.png" alt="Headphones" style="width:446px; height:446px;">
         <form action="" class="formRegister">
-          <h3>Register</h3>
-          <input type="text" id="name" name="name" placeholder="Enter Your Name">
-          <input type="text" id="email1" name="email" placeholder="Enter Your Email">
-          <input type="password" id="password1" name="password1" placeholder="Enter Your Password">
-          <input type="password" id="password2" name="password2" placeholder="Confirm Your Password">
-          <div class="button">
-            <button type="submit">Register</button>
-          </div>
-          <p>Already Have An Account? <a href="">Login Here</a></p>
+            <h3>Register</h3>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name">
+            <input type="text" id="email1" name="email" placeholder="Enter Your Email">
+            <input type="password" id="password1" name="password1" placeholder="Enter Your Password">
+            <input type="password" id="password2" name="password2" placeholder="Confirm Your Password">
+            <div class="button">
+                <button type="submit">Register</button>
+            </div>
+            <p>Already Have An Account? <a href="">Login Here</a></p>
         </form>
-      </div>
-    </section>
-    <audio id="audio-player" controls style="display: none;"></audio>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="../js/auth.js"></script>
-    <script src="../js/albums.js"></script>
+    </div>
+</section>
+<audio id="audio-player" controls style="display: none;"></audio>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/albums.js"></script>
+<script>
+    // Initialize lazy loading when page loads
+    document.addEventListener('DOMContentLoaded', function () {
+        const lazyLoader = new LazyLoader();
+        lazyLoader.observe();
+    });
+</script>
 </body>
 
 </html>

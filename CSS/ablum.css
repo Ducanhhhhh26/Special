@@ -1,28 +1,96 @@
 * {
-  margin: 0;
   padding: 0;
+  margin: 0;
   box-sizing: border-box;
 }
 
 body {
-  background-color: #0C1020;
-  color: white;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  overflow-x: hidden;
   margin: 0;
-  padding: 0;
+  font-family: Arial, sans-serif;
 }
 
 /* Header */
 header {
   background-color: #1B2039;
+  margin-left: 30px;
 
 }
 
-.search-container {
+.albums-section {
+  margin-bottom: 0;
+}
+
+.albums-section p {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px !important;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-weight: bold;
+  padding-left: 40px;
+}
+
+/* Album Section Styles */
+.album-section {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 25px;
+  margin: 20px 40px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.album-section2 {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 25px;
+  margin: 20px 40px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.section-header h2 {
+  color: #00c4ff;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.view-all-btn {
+  color: #3BC8E7;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 8px 16px;
+  border: 1px solid #3BC8E7;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.view-all-btn:hover {
+  background-color: #3BC8E7;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 10px 0;
+}
+
+container {
   position: relative;
   width: 250px;
-  margin-left: 3.5rem;
+  margin-left: 3rem;
 }
 
 .search-input {
@@ -84,7 +152,13 @@ header {
   transform: translateY(-2px);
 }
 
-/* side bar */
+.huge {
+  height: 100%;
+  width: 100%;
+  background-color: #14182a;
+}
+
+/* Sidebar */
 .sidebar {
   position: fixed;
   top: 0;
@@ -102,12 +176,6 @@ header {
   /* Hiệu ứng chuyển đổi mượt mà */
 }
 
-.sidebar a.active {
-  background-color: #333;
-  color: white;
-  border-radius: 8px;
-}
-
 .sidebar.expanded {
   width: 200px;
   /* Chiều rộng khi mở rộng */
@@ -115,10 +183,6 @@ header {
   /* Căn chỉnh các mục sang trái khi mở rộng */
   padding-left: 20px;
   /* Thêm padding bên trái */
-}
-
-.sidebar-chevorn i {
-  transition: transform 1s ease;
 }
 
 .sidebar .logo {
@@ -201,6 +265,12 @@ header {
   /* Thêm để tạo khoảng cách từ cạnh trái */
 }
 
+.sidebar a.active {
+  background-color: #333;
+  color: white;
+  border-radius: 8px;
+}
+
 .sidebar a i {
   margin-right: 10px;
   /* Giữa icon và nhãn */
@@ -233,194 +303,181 @@ header {
   background-color: #3BC8E7;
 }
 
-/* conten*/
-.featured-albums {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: nowrap;
-  gap: 1.8rem;
+main {
+  padding-left: 50px;
+  margin-left: 30px;
 }
 
-.Featured-item {
-  margin-top: 2rem;
+img {
+  transition: transform 0.5s ease;
 }
 
-.text-featured {
-  color: #3BC8E7;
-  font-size: 20px;
+img:hover {
+  transform: scale(1.1);
+}
+
+.albums-section {
+  margin-bottom: 0;
+}
+
+.albums-section p {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px !important;
+  margin-bottom: 20px;
+  color: #00c4ff;
+  margin-top: 48px;
+}
+
+.text {
+  width: 142px;
   border-bottom: 1px solid #3BC8E7;
-
+  margin-left: 30px;
+  margin-bottom: 20px;
 }
 
-.view-more {
-  margin-top: 1rem;
+/* Wrapper dùng để ẩn phần trượt */
+
+
+/* Card từng album */
+.album-card {
+  flex-shrink: 0;
+  width: 379px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+  border-radius: 12px;
+  padding: 15px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.trending-albums {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: nowrap;
-  gap: 1.8rem;
+.album-card:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, rgba(59, 200, 231, 0.2), rgba(0, 196, 255, 0.1));
+  box-shadow: 0 8px 25px rgba(59, 200, 231, 0.3);
 }
 
-.Artists-albums {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: nowrap;
-  gap: 1.8rem;
-}
-
-.Trending-item {
-  margin-top: 2rem;
-}
-
-.Artists-item {
-  margin-top: 2rem;
-}
-
-.text-trending {
-  color: #3BC8E7;
-  font-size: 20px;
-  border-bottom: 1px solid #3BC8E7;
-}
-
-.text-Artists {
-  color: #3BC8E7;
-  font-size: 20px;
-  border-bottom: 1px solid #3BC8E7;
-}
-
-.small-img {
-
-  width: 50px;
-  height: 50px;
+.album-card img {
+  width: 100%;
+  height: 210px;
   object-fit: cover;
-  /* giúp ảnh không bị méo */
+  object-position: center;
+  border-radius: 8px;
 }
 
-.text-top15 {
-  color: #3BC8E7;
-  font-size: 20px;
-  border-bottom: 1px solid #3BC8E7;
-}
-
-.text-top {
-  font-size: 20px;
-
-}
-
-.text-top2 {
-  font-size: 15px;
-
-}
-
-.divimg {
-  gap: 1rem;
-  margin: 5px;
-}
-
-.trendingRow {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 3rem;
-}
-
-.trendingItem {
-  display: flex;
-  gap: 0.5rem;
-  margin-bottom: 2rem;
-}
-
-/* Music Player */
-.music-player {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background-color: #777777e4;
-  padding: 10px 0;
-  border-top: 1px solid #ccc;
-  /* border-color */
-  z-index: 1000;
-}
-
-.player-album-img {
-  width: 50px;
-  height: 50px;
-  border-radius: 5px;
-  overflow: hidden;
-}
-
-.player-song-info h6 {
-  color: #ffffff;
-  /* light-color */
-  margin-bottom: 0;
+.album-card p {
+  margin-top: 10px;
   font-size: 14px;
-}
-
-.player-song-info p {
-  color: #cccccc;
-  /* muted-color */
-  margin-bottom: 0;
-  font-size: 12px;
-}
-
-.player-btn {
-  background-color: transparent;
-  border: none;
-  color: #222222;
-  /* text-color */
-  font-size: 20px;
-  cursor: pointer;
-}
-
-.play-btn {
-  width: 40px;
-  height: 40px;
-  background-color: #007bff;
-  /* primary-color */
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   color: #ffffff;
-  /* light-color */
+  font-weight: bold;
 }
 
-.progress-container {
-  width: 100%;
+.carousel-wrapper {
+  width: 1217px;
+  overflow: hidden;
+  margin: 0 auto;
 }
 
-.current-time,
-.total-time {
+/* Grid dùng để trượt */
+.albums-grid {
+  display: flex;
+  gap: 20px;
+  animation: slide-left 15s linear infinite;
+  width: max-content;
+}
+
+/* Keyframe cho hiệu ứng trượt */
+@keyframes slide-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+    /* Nếu nhân đôi danh sách trong JS */
+  }
+}
+
+.albums-grid:hover {
+  animation-play-state: paused;
+}
+
+
+
+
+.albums-section2 {
+  margin-bottom: 0;
+}
+
+.albums-section2 p {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px !important;
+  margin-bottom: 20px;
+  color: #00c4ff;
+  /* padding-left: 30px; */
+  /* margin-left: 30px; */
+  margin-top: 48px;
+}
+
+.albums-grid2 {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  /* 6 cột đều nhau */
+  gap: 20px;
+  padding: 0 40px;
+}
+
+.album-item {
+  text-align: center;
+}
+
+.album-card2 {
+  text-align: center;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+  border-radius: 10px;
+  padding: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.album-card2:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, rgba(59, 200, 231, 0.15), rgba(0, 196, 255, 0.08));
+  box-shadow: 0 6px 20px rgba(59, 200, 231, 0.2);
+}
+
+.album-card2 img {
+  width: 179px;
+  height: 179px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.album-card2 p {
+  margin-top: 10px;
   font-size: 12px;
-  color: #cccccc;
-  /* muted-color */
+  color: #ffffff;
+  font-weight: 500;
 }
 
-.progress {
-  height: 5px;
-  background-color: rgba(255, 255, 255, 0.1);
+.artist-image {
+  width: 100%;
+  aspect-ratio: 179 / 210;
+  /* Giữ tỷ lệ như kích thước gốc */
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
 }
 
-.progress-bar {
-  background-color: #007bff;
-  /* primary-color */
+.artist-title {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ffffff;
 }
 
-.player-option-btn {
-  background-color: transparent;
-  border: none;
-  color: #222222;
-  /* text-color */
-  font-size: 16px;
-  cursor: pointer;
-}
+
+
 
 /*footer*/
 .footer {
@@ -577,22 +634,6 @@ header {
   border-top: 1px solid #2e3b4e;
   font-size: 12px;
   color: #cccccc;
-}
-
-.text-Releases {
-  color: #3BC8E7;
-  font-size: 20px;
-  border-bottom: 1px solid #3BC8E7;
-  margin-top: 3rem;
-  margin-bottom: 2rem;
-}
-
-.top15_albums>div {
-  margin-right: 20px;
-}
-
-.top15_albums>div:last-child {
-  margin-right: 0;
 }
 
 .modalLogin {
@@ -785,6 +826,92 @@ header {
   text-decoration: none;
   color: white;
   font-weight: bold;
+}
+
+/* Music Player */
+.music-player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #777777e4;
+  padding: 10px 0;
+  border-top: 1px solid #ccc;
+  /* border-color */
+  z-index: 1000;
+}
+
+.player-album-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.player-song-info h6 {
+  color: #ffffff;
+  /* light-color */
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.player-song-info p {
+  color: #cccccc;
+  /* muted-color */
+  margin-bottom: 0;
+  font-size: 12px;
+}
+
+.player-btn {
+  background-color: transparent;
+  border: none;
+  color: #222222;
+  /* text-color */
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.play-btn {
+  width: 40px;
+  height: 40px;
+  background-color: #007bff;
+  /* primary-color */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  /* light-color */
+}
+
+.progress-container {
+  width: 100%;
+}
+
+.current-time,
+.total-time {
+  font-size: 12px;
+  color: #cccccc;
+  /* muted-color */
+}
+
+.progress {
+  height: 5px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.progress-bar {
+  background-color: #007bff;
+  /* primary-color */
+}
+
+.player-option-btn {
+  background-color: transparent;
+  border: none;
+  color: #222222;
+  /* text-color */
+  font-size: 16px;
+  cursor: pointer;
 }
 
 .logout-btn {

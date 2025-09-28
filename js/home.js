@@ -1,76 +1,323 @@
-// let musicData = {
-//   played: [
-//     { id: "1", title: "Endless Summer", artist: "Sarah Johnson", image: "../assets/images/img_2.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "2", title: "Midnight Dreams", artist: "Alex Turner", image: "../assets/images/img_3.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "3", title: "Neon Lights", artist: "Electro Beats", image: "../assets/images/img_4.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "4", title: "Mountain View", artist: "Nature Sounds", image: "../assets/images/img_5.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "5", title: "City Lights", artist: "Urban Rhythms", image: "../assets/images/img_6.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "6", title: "Ocean Waves", artist: "Coastal Sounds", image: "../assets/images/img_7.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "7", title: "Bloodlust", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song1.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "8", title: "Time flies", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song5.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "9", title: "Dark matters", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song6.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "10", title: "Eye to eye", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song1.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "11", title: "Cloud nine", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song3.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "12", title: "Cobweb of lies", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song5.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" }
-//   ],
-//   top15: [
-//     { id: "1", title: "Summer Vibes", artist: "Beach Boys", image: "../assets/images/img_10.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "2", title: "Moonlit Nights", artist: "Luna Echo", image: "../assets/images/img_11.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "3", title: "Electric Pulse", artist: "DJ Spark", image: "../assets/images/img_12.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "4", title: "Golden Hour", artist: "Sunny Days", image: "../assets/images/img_13.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "5", title: "Echoes of Love", artist: "Heartstrings", image: "../assets/images/img_14.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "6", title: "City Dreams", artist: "Urban Echo", image: "../assets/images/img_15.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "7", title: "Starry Sky", artist: "Night Glow", image: "../assets/images/img_16.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "8", title: "Rhythm Flow", artist: "Beat Master", image: "../assets/images/img_17.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "9", title: "Ocean Breeze", artist: "Wave Riders", image: "../assets/images/img_18.png", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3" },
-//     { id: "10", title: "Sunset Glow", artist: "Horizon Band", image: "../assets/images/img_14.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "11", title: "Neon Dreams", artist: "Light Pulse", image: "../assets/images/img_17.png", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3" },
-//     { id: "12", title: "Wild Hearts", artist: "Free Spirits", image: "../assets/images/img_10.png", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" },
-//     { id: "13", title: "Crystal Echo", artist: "Glass Notes", image: "../assets/images/img_16.png", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" },
-//     { id: "14", title: "Frosty Nights", artist: "Winter Chill", image: "../assets/images/img_19.png", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3" },
-//     { id: "15", title: "Fire Within", artist: "Blaze Band", image: "../assets/images/img_15.png", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3" }
-//   ],
-//   artist: [
-//     { id: "1", title: "Endless Summer", artist: "Sarah Johnson", image: "../assets/images/img_2.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "2", title: "Midnight Dreams", artist: "Alex Turner", image: "../assets/images/img_3.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "3", title: "Neon Lights", artist: "Electro Beats", image: "../assets/images/img_4.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "4", title: "Mountain View", artist: "Nature Sounds", image: "../assets/images/img_5.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "5", title: "City Lights", artist: "Urban Rhythms", image: "../assets/images/img_6.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "6", title: "Ocean Waves", artist: "Coastal Sounds", image: "../assets/images/img_7.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "7", title: "Bloodlust", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song1.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "8", title: "Time flies", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song5.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "9", title: "Dark matters", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song6.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "10", title: "Eye to eye", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song1.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "11", title: "Cloud nine", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song3.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "12", title: "Cobweb of lies", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song5.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" }
-//   ],
-//   releases: [
-//     { title: "Dark Alley Acoustic", artist: "Ava Cornish", image: "../assets/images/img_14.png", duration: "5:10", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3" },
-//     { title: "Dreamy Nights", artist: "Luna Echo", image: "../assets/images/img_16.png", duration: "4:30", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3" },
-//     { title: "Electric Vibes", artist: "DJ Spark", image: "../assets/images/img_11.png", duration: "3:45", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3" },
-//     { title: "Golden Sunset", artist: "Sunny Days", image: "../assets/images/img_15.png", duration: "4:15", mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3" }
-//   ],
-//   albums: [
-//     { id: "1", title: "Endless Summer", artist: "Sarah Johnson", image: "../assets/images/img_2.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "2", title: "Midnight Dreams", artist: "Alex Turner", image: "../assets/images/img_3.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "3", title: "Neon Lights", artist: "Electro Beats", image: "../assets/images/img_4.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "4", title: "Mountain View", artist: "Nature Sounds", image: "../assets/images/img_5.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "5", title: "City Lights", artist: "Urban Rhythms", image: "../assets/images/img_6.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "6", title: "Ocean Waves", artist: "Coastal Sounds", image: "../assets/images/img_7.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "7", title: "Bloodlust", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song1.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "8", title: "Time flies", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song5.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "9", title: "Dark matters", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song6.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "10", title: "Eye to eye", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song1.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "11", title: "Cloud nine", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song3.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" },
-//     { id: "12", title: "Cobweb of lies", artist: "Ava Cornish & Brian Hill", image: "../assets/images/song5.jpg.png", mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3" }
-//   ]
-// };
-let musicData = JSON.parse(localStorage.getItem("homepage")) || {
-  played: [],
-  top15: [],
-  artist: [],
-  releases: [],
-  albums: []
+// Music data với nguồn nhạc đa dạng
+let musicData = {
+  played: [
+    {
+      id: "1",
+      title: "Endless Summer",
+      artist: "Sarah Johnson",
+      image: "../assets/images/img_2.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      id: "2",
+      title: "Midnight Dreams",
+      artist: "Alex Turner",
+      image: "../assets/images/img_3.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    {
+      id: "3",
+      title: "Neon Lights",
+      artist: "Electro Beats",
+      image: "../assets/images/img_4.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    {
+      id: "4",
+      title: "Mountain View",
+      artist: "Nature Sounds",
+      image: "../assets/images/img_5.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    {
+      id: "5",
+      title: "City Lights",
+      artist: "Urban Rhythms",
+      image: "../assets/images/img_6.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    {
+      id: "6",
+      title: "Ocean Waves",
+      artist: "Coastal Sounds",
+      image: "../assets/images/img_7.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"
+    },
+    {
+      id: "7",
+      title: "Bloodlust",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song1.jpg.png",
+      mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3"
+    },
+    {
+      id: "8",
+      title: "Time flies",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song5.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3"
+    },
+    {
+      id: "9",
+      title: "Dark matters",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song6.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3"
+    },
+    {
+      id: "10",
+      title: "Eye to eye",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song1.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3"
+    },
+    {
+      id: "11",
+      title: "Cloud nine",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song3.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3"
+    },
+    {
+      id: "12",
+      title: "Cobweb of lies",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song5.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3"
+    }
+  ],
+  top15: [
+    {
+      id: "1",
+      title: "Summer Vibes",
+      artist: "Beach Boys",
+      image: "../assets/images/img_10.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3"
+    },
+    {
+      id: "2",
+      title: "Moonlit Nights",
+      artist: "Luna Echo",
+      image: "../assets/images/img_11.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3"
+    },
+    {
+      id: "3",
+      title: "Electric Pulse",
+      artist: "DJ Spark",
+      image: "../assets/images/img_12.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3"
+    },
+    {
+      id: "4",
+      title: "Golden Hour",
+      artist: "Sunny Days",
+      image: "../assets/images/img_13.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3"
+    },
+    {
+      id: "5",
+      title: "Echoes of Love",
+      artist: "Heartstrings",
+      image: "../assets/images/img_14.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3"
+    },
+    {
+      id: "6",
+      title: "City Dreams",
+      artist: "Urban Echo",
+      image: "../assets/images/img_15.png",
+      mp3: "https://samplesongs.netlify.app/Bad%20Liar.mp3"
+    },
+    {
+      id: "7",
+      title: "Starry Sky",
+      artist: "Night Glow",
+      image: "../assets/images/img_16.png",
+      mp3: "https://samplesongs.netlify.app/Faded.mp3"
+    },
+    {
+      id: "8",
+      title: "Rhythm Flow",
+      artist: "Beat Master",
+      image: "../assets/images/img_17.png",
+      mp3: "https://samplesongs.netlify.app/Cheap%20Thrills.mp3"
+    },
+    {
+      id: "9",
+      title: "Ocean Breeze",
+      artist: "Wave Riders",
+      image: "../assets/images/img_18.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    {
+      id: "10",
+      title: "Sunset Glow",
+      artist: "Horizon Band",
+      image: "../assets/images/img_14.png",
+      mp3: "https://samplesongs.netlify.app/Perfect.mp3"
+    },
+    {
+      id: "11",
+      title: "Neon Dreams",
+      artist: "Light Pulse",
+      image: "../assets/images/img_17.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3"
+    },
+    {
+      id: "12",
+      title: "Wild Hearts",
+      artist: "Free Spirits",
+      image: "../assets/images/img_10.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3"
+    },
+    {
+      id: "13",
+      title: "Crystal Echo",
+      artist: "Glass Notes",
+      image: "../assets/images/img_16.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3"
+    },
+    {
+      id: "14",
+      title: "Frosty Nights",
+      artist: "Winter Chill",
+      image: "../assets/images/img_19.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3"
+    },
+    {
+      id: "15",
+      title: "Fire Within",
+      artist: "Blaze Band",
+      image: "../assets/images/img_15.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3"
+    }
+  ],
+  artist: [
+    {
+      id: "1",
+      title: "Endless Summer",
+      artist: "Sarah Johnson",
+      image: "../assets/images/img_2.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      id: "2",
+      title: "Midnight Dreams",
+      artist: "Alex Turner",
+      image: "../assets/images/img_3.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    {
+      id: "3",
+      title: "Neon Lights",
+      artist: "Electro Beats",
+      image: "../assets/images/img_4.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    {
+      id: "4",
+      title: "Mountain View",
+      artist: "Nature Sounds",
+      image: "../assets/images/img_5.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    {
+      id: "5",
+      title: "City Lights",
+      artist: "Urban Rhythms",
+      image: "../assets/images/img_6.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    {
+      id: "6",
+      title: "Ocean Waves",
+      artist: "Coastal Sounds",
+      image: "../assets/images/img_7.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"
+    }
+  ],
+  releases: [
+    {
+      title: "Dark Alley Acoustic",
+      artist: "Ava Cornish",
+      image: "../assets/images/img_14.png",
+      duration: "5:10",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3"
+    },
+    {
+      title: "Dreamy Nights",
+      artist: "Luna Echo",
+      image: "../assets/images/img_16.png",
+      duration: "4:30",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3"
+    },
+    {
+      title: "Electric Vibes",
+      artist: "DJ Spark",
+      image: "../assets/images/img_11.png",
+      duration: "3:45",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3"
+    },
+    {
+      title: "Golden Sunset",
+      artist: "Sunny Days",
+      image: "../assets/images/img_15.png",
+      duration: "4:15",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3"
+    }
+  ],
+  albums: [
+    {
+      id: "1",
+      title: "Bloodlust",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song1.jpg.png",
+      mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3"
+    },
+    {
+      id: "2",
+      title: "Time flies",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song5.jpg.png",
+      mp3: "https://samplesongs.netlify.app/Bad%20Liar.mp3"
+    },
+    {
+      id: "3",
+      title: "Dark matters",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song6.jpg.png",
+      mp3: "https://samplesongs.netlify.app/Faded.mp3"
+    },
+    {
+      id: "4",
+      title: "Eye to eye",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song1.jpg.png",
+      mp3: "https://samplesongs.netlify.app/Perfect.mp3"
+    },
+    {
+      id: "5",
+      title: "Cloud nine",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song3.jpg.png",
+      mp3: "https://samplesongs.netlify.app/Cheap%20Thrills.mp3"
+    },
+    {
+      id: "6",
+      title: "Cobweb of lies",
+      artist: "Ava Cornish & Brian Hill",
+      image: "../assets/images/song5.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3"
+    },
+    {
+      id: "7",
+      title: "Love Story",
+      artist: "Romance Band",
+      image: "../assets/images/song5.jpg.png",
+      mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3"
+    }
+  ]
 };
 // Danh sách tài khoản tĩnh
 let accounts = JSON.parse(localStorage.getItem('accounts')) || [
@@ -122,6 +369,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const playerImg = document.querySelector(".player-album-img img");
   const playerTitle = document.querySelector(".player-song-info h6");
   const playerArtist = document.querySelector(".player-song-info p");
+  const currentTimeSpan = document.querySelector(".current-time");
+  const totalTimeSpan = document.querySelector(".total-time");
+  const progressBar = document.querySelector(".progress-bar");
+  const progressContainer = document.querySelector(".progress");
   const loginBtn = document.querySelector(".login-btn");
   const registerBtn = document.querySelector(".register-btn");
   const modalLogin = document.querySelector(".modalLogin");
@@ -262,32 +513,137 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Phát bài hát
   function playSong(song, index, playlist) {
+    console.log("playSong called with:", song.title, "index:", index);
+
     if (!song || !song.mp3) {
+      console.error("Invalid song:", song);
       Swal.fire("Lỗi!", "Bài hát không hợp lệ.", "error");
       return;
     }
+
     currentSongIndex = index;
     currentPlaylist = playlist;
     playerImg.src = song.image;
     playerTitle.textContent = song.title;
     playerArtist.textContent = song.artist;
     audioPlayer.src = song.mp3;
-    audioPlayer.play();
-    isPlaying = true;
-    playBtn.querySelector("i").classList.replace("bi-play-fill", "bi-pause-fill");
+
+    console.log("Audio src set to:", audioPlayer.src);
+
+    // Reset progress bar
+    if (progressBar && currentTimeSpan && totalTimeSpan) {
+      progressBar.style.width = '0%';
+      currentTimeSpan.textContent = '0:00';
+      totalTimeSpan.textContent = '0:00';
+    }
+
+    audioPlayer.play().then(() => {
+      console.log("Audio playback started successfully");
+      isPlaying = true;
+      if (playBtn) {
+        playBtn.querySelector("i").classList.replace("bi-play-fill", "bi-pause-fill");
+      }
+    }).catch(error => {
+      console.error("Error playing audio in playSong:", error);
+      Swal.fire("Lỗi!", "Không thể phát bài hát này.", "error");
+    });
+  }
+
+  // Format time display
+  function formatTime(seconds) {
+    if (isNaN(seconds)) return '0:00';
+    const minutes = Math.floor(seconds / 60);
+    const remainingSeconds = Math.floor(seconds % 60);
+    return `${minutes}:${remainingSeconds.toString().padStart(2, '0')}`;
+  }
+
+  // Update progress bar
+  function updateProgress() {
+    if (audioPlayer.duration && progressBar && currentTimeSpan && totalTimeSpan) {
+      const currentTime = audioPlayer.currentTime;
+      const duration = audioPlayer.duration;
+      const progressPercent = (currentTime / duration) * 100;
+
+      progressBar.style.width = `${progressPercent}%`;
+      currentTimeSpan.textContent = formatTime(currentTime);
+      totalTimeSpan.textContent = formatTime(duration);
+    }
+  }
+
+  // Audio event listeners
+  if (audioPlayer) {
+    audioPlayer.addEventListener('timeupdate', updateProgress);
+
+    audioPlayer.addEventListener('loadedmetadata', () => {
+      if (totalTimeSpan) {
+        totalTimeSpan.textContent = formatTime(audioPlayer.duration);
+      }
+    });
+
+    audioPlayer.addEventListener('ended', () => {
+      // Auto play next song
+      if (currentSongIndex < currentPlaylist.length - 1) {
+        playSong(currentPlaylist[currentSongIndex + 1], currentSongIndex + 1, currentPlaylist);
+      } else {
+        isPlaying = false;
+        if (playBtn) {
+          playBtn.querySelector("i").classList.replace("bi-pause-fill", "bi-play-fill");
+        }
+      }
+    });
+
+    audioPlayer.addEventListener('error', (e) => {
+      console.error("Audio error:", e);
+      Swal.fire("Lỗi!", "Có lỗi khi phát nhạc. Thử bài khác nhé!", "error");
+    });
+  }
+
+  // Click on progress bar to seek
+  if (progressContainer) {
+    progressContainer.addEventListener('click', (e) => {
+      if (audioPlayer.duration) {
+        const rect = progressContainer.getBoundingClientRect();
+        const clickX = e.clientX - rect.left;
+        const width = rect.width;
+        const clickPercent = clickX / width;
+        const seekTime = clickPercent * audioPlayer.duration;
+        audioPlayer.currentTime = seekTime;
+      }
+    });
   }
 
   // Nhấn nút phát/tạm dừng
   if (playBtn) {
     playBtn.addEventListener("click", () => {
+      console.log("Play button clicked, isPlaying:", isPlaying, "currentSongIndex:", currentSongIndex);
+
       if (isPlaying) {
         audioPlayer.pause();
         isPlaying = false;
         playBtn.querySelector("i").classList.replace("bi-pause-fill", "bi-play-fill");
       } else {
-        audioPlayer.play();
-        isPlaying = true;
-        playBtn.querySelector("i").classList.replace("bi-play-fill", "bi-pause-fill");
+        // Nếu chưa có bài nào được chọn, chọn bài đầu tiên
+        if (currentSongIndex === -1 || !audioPlayer.src) {
+          console.log("No song selected, playing first song");
+          if (musicData.played && musicData.played.length > 0) {
+            playSong(musicData.played[0], 0, musicData.played);
+            return;
+          }
+        }
+
+        console.log("Attempting to play current song:", audioPlayer.src);
+        audioPlayer.play().then(() => {
+          console.log("Audio play successful");
+          isPlaying = true;
+          playBtn.querySelector("i").classList.replace("bi-play-fill", "bi-pause-fill");
+        }).catch(error => {
+          console.error("Error playing audio:", error);
+          // Thử phát bài đầu tiên nếu có lỗi
+          if (musicData.played && musicData.played.length > 0) {
+            console.log("Retrying with first song");
+            playSong(musicData.played[0], 0, musicData.played);
+          }
+        });
       }
     });
   }
@@ -358,9 +714,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-// Chức năng thanh bên
+  // Chức năng thanh bên
 
-let isSidebarExpanded = false;
+  let isSidebarExpanded = false;
 
   if (chevronBtn) {
     chevronBtn.addEventListener("click", () => {
@@ -415,6 +771,68 @@ let isSidebarExpanded = false;
   setupCarousel("featured-artists");
   setupCarousel("featured-albums");
 
+  // Modal Login/Register functionality
+  if (loginBtn && modalLogin) {
+    loginBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      modalLogin.style.display = "flex";
+    });
+  }
+
+  if (registerBtn && modalRegister) {
+    registerBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      modalRegister.style.display = "flex";
+    });
+  }
+
+  if (registerLink && modalLogin && modalRegister) {
+    registerLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      modalLogin.style.display = "none";
+      modalRegister.style.display = "flex";
+    });
+  }
+
+  if (loginLink && modalLogin && modalRegister) {
+    loginLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      modalRegister.style.display = "none";
+      modalLogin.style.display = "flex";
+    });
+  }
+
+  // Close modals when clicking outside
+  if (modalLogin) {
+    modalLogin.addEventListener("click", (e) => {
+      if (e.target === modalLogin) {
+        modalLogin.style.display = "none";
+      }
+    });
+  }
+
+  if (modalRegister) {
+    modalRegister.addEventListener("click", (e) => {
+      if (e.target === modalRegister) {
+        modalRegister.style.display = "none";
+      }
+    });
+  }
+
   // Initialize music player and UI
+  // Save musicData to localStorage for other pages
+  localStorage.setItem('musicData', JSON.stringify(musicData));
+
+  // Prepare default song but don't play it
+  if (musicData.played && musicData.played.length > 0) {
+    const defaultSong = musicData.played[0];
+    playerImg.src = defaultSong.image;
+    playerTitle.textContent = defaultSong.title;
+    playerArtist.textContent = defaultSong.artist;
+    audioPlayer.src = defaultSong.mp3;
+    currentSongIndex = 0;
+    currentPlaylist = musicData.played;
+  }
+
   showSongs();
 });

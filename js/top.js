@@ -20,6 +20,10 @@ document.addEventListener("DOMContentLoaded", () => {
   // Lấy dữ liệu tracks từ localStorage
   let storedTracks = JSON.parse(localStorage.getItem("tracks")) || [];
 
+  // Clear old data and force refresh with new song data
+  localStorage.removeItem("tracks");
+  storedTracks = [];
+
   // Nếu chưa có tracks trong localStorage, thêm dữ liệu mặc định
   if (!storedTracks.length) {
     storedTracks = [
@@ -27,108 +31,108 @@ document.addEventListener("DOMContentLoaded", () => {
         Top_Music: [
           {
             id: 1,
-            artist: "Ava Cornish",
-            nameMusic: "Until I Met You",
+            artist: "The Weeknd",
+            nameMusic: "Blinding Lights",
             img: "../assets/1.png",
-            mp3: "../assets/audio/Faded.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
           },
           {
             id: 2,
-            artist: "Ava Cornish",
-            nameMusic: "Walking Promises",
+            artist: "Harry Styles",
+            nameMusic: "Watermelon Sugar",
             img: "../assets/2.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://samplesongs.netlify.app/Death%20Bed.mp3",
           },
           {
             id: 3,
-            artist: "Ava Cornish",
-            nameMusic: "Gimme Some Courage",
+            artist: "Dua Lipa",
+            nameMusic: "Levitating",
             img: "../assets/3.png",
-            mp3: "../assets/audio/Hate_Me.mp3",
+            mp3: "https://samplesongs.netlify.app/Faded.mp3",
           },
           {
             id: 4,
-            artist: "Ava Cornish",
-            nameMusic: "Desired Games",
+            artist: "Olivia Rodrigo",
+            nameMusic: "Good 4 U",
             img: "../assets/4.png",
-            mp3: "../assets/audio/Without_Me.mp3",
+            mp3: "https://samplesongs.netlify.app/Perfect.mp3",
           },
           {
             id: 5,
-            artist: "Ava Cornish",
-            nameMusic: "Dark Alley Acoustic",
+            artist: "The Kid LAROI, Justin Bieber",
+            nameMusic: "Stay",
             img: "../assets/5.png",
-            mp3: "../assets/audio/Faded.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
           },
           {
             id: 6,
-            artist: "Ava Cornish",
-            nameMusic: "Walking Promises",
+            artist: "Ed Sheeran",
+            nameMusic: "Bad Habits",
             img: "../assets/6.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://samplesongs.netlify.app/Bad%20Liar.mp3",
           },
           {
             id: 7,
-            artist: "Ava Cornish",
-            nameMusic: "Endless Things",
+            artist: "Lil Nas X",
+            nameMusic: "Montero",
             img: "../assets/7.png",
-            mp3: "../assets/audio/Hate_Me.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
           },
           {
             id: 8,
-            artist: "Ava Cornish",
-            nameMusic: "Dream Your Moments",
+            artist: "Olivia Rodrigo",
+            nameMusic: "Drivers License",
             img: "../assets/8.png",
-            mp3: "../assets/audio/Without_Me.mp3",
+            mp3: "https://samplesongs.netlify.app/Cheap%20Thrills.mp3",
           },
           {
             id: 9,
-            artist: "Ava Cornish",
-            nameMusic: "Until I Met You",
+            artist: "Justin Bieber ft. Daniel Caesar",
+            nameMusic: "Peaches",
             img: "../assets/9.png",
-            mp3: "../assets/audio/Faded.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
           },
           {
             id: 10,
-            artist: "Ava Cornish",
-            nameMusic: "Gimme Some Courage",
+            artist: "Lil Nas X, Jack Harlow",
+            nameMusic: "Industry Baby",
             img: "../assets/10.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
           },
           {
             id: 11,
-            artist: "Ava Cornish",
-            nameMusic: "Dark Alley Acoustic",
+            artist: "Ed Sheeran",
+            nameMusic: "Shivers",
             img: "../assets/11.png",
-            mp3: "../assets/audio/Hate_Me.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3",
           },
           {
             id: 12,
-            artist: "Ava Cornish",
-            nameMusic: "The Heartbeat Stops",
+            artist: "Glass Animals",
+            nameMusic: "Heat Waves",
             img: "../assets/12.png",
-            mp3: "../assets/audio/Without_Me.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3",
           },
           {
             id: 13,
-            artist: "Ava Cornish",
-            nameMusic: "One More Stranger",
+            artist: "Justin Bieber",
+            nameMusic: "Ghost",
             img: "../assets/13.png",
-            mp3: "../assets/audio/Faded.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3",
           },
           {
             id: 14,
-            artist: "Ava Cornish",
-            nameMusic: "Walking Promises",
+            artist: "Taylor Swift",
+            nameMusic: "Anti-Hero",
             img: "../assets/14.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3",
           },
           {
             id: 15,
-            artist: "Ava Cornish",
-            nameMusic: "Endless Things",
+            artist: "Harry Styles",
+            nameMusic: "As It Was",
             img: "../assets/15.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3",
           },
         ],
       },
@@ -136,45 +140,45 @@ document.addEventListener("DOMContentLoaded", () => {
         Top_All_Times: [
           {
             id: 16,
-            artist: "Ava Cornish & Brian Hill",
-            nameMusic: "Bloodlust",
+            artist: "Queen",
+            nameMusic: "Bohemian Rhapsody",
             img: "../assets/album1.jpg.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3",
           },
           {
             id: 17,
-            artist: "Ava Cornish & Brian Hill",
-            nameMusic: "Time flies",
+            artist: "Michael Jackson",
+            nameMusic: "Billie Jean",
             img: "../assets/album2.jpg.png",
-            mp3: "../assets/audio/Faded.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-17.mp3",
           },
           {
             id: 18,
-            artist: "Ava Cornish & Brian Hill",
-            nameMusic: "Dark matters",
+            artist: "The Beatles",
+            nameMusic: "Hey Jude",
             img: "../assets/album3.jpg.png",
-            mp3: "../assets/audio/Hate_Me.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-18.mp3",
           },
           {
             id: 19,
-            artist: "Ava Cornish & Brian Hill",
-            nameMusic: "Eye to eye",
+            artist: "Led Zeppelin",
+            nameMusic: "Stairway to Heaven",
             img: "../assets/album4.jpg.png",
-            mp3: "../assets/audio/Without_Me.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-19.mp3",
           },
           {
             id: 20,
-            artist: "Ava Cornish & Brian Hill",
-            nameMusic: "Cloud nine",
+            artist: "Pink Floyd",
+            nameMusic: "Hotel California",
             img: "../assets/album5.jpg.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-20.mp3",
           },
           {
             id: 21,
-            artist: "Ava Cornish & Brian Hill",
-            nameMusic: "Cobweb of lies",
+            artist: "Bob Dylan",
+            nameMusic: "Like a Rolling Stone",
             img: "../assets/album6.jpg.png",
-            mp3: "../assets/audio/Without_Me.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-21.mp3",
           },
         ],
       },
@@ -182,31 +186,31 @@ document.addEventListener("DOMContentLoaded", () => {
         Trending: [
           {
             id: 22,
-            artist: "Ava Cornish",
-            nameMusic: "Dark Alley Acoustic",
+            artist: "Bruno Mars",
+            nameMusic: "Flowers",
             img: "../assets/1.png",
-            mp3: "../assets/audio/Death_Bed.mp3",
+            mp3: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-22.mp3",
           },
           {
             id: 23,
-            artist: "Ava Cornish",
-            nameMusic: "Until I Met You",
+            artist: "SZA",
+            nameMusic: "Kill Bill",
             img: "../assets/2.png",
-            mp3: "../assets/audio/Faded.mp3",
+            mp3: "https://samplesongs.netlify.app/Faded.mp3",
           },
           {
             id: 24,
-            artist: "Ava Cornish",
-            nameMusic: "Gimme Some Courage",
+            artist: "Post Malone",
+            nameMusic: "Chemical",
             img: "../assets/3.png",
-            mp3: "../assets/audio/Hate_Me.mp3",
+            mp3: "https://samplesongs.netlify.app/Hate%20Me.mp3",
           },
           {
             id: 25,
-            artist: "Ava Cornish",
-            nameMusic: "Desired Games",
+            artist: "Ariana Grande",
+            nameMusic: "Yes, And?",
             img: "../assets/4.png",
-            mp3: "../assets/audio/Hate_Me.mp3",
+            mp3: "https://samplesongs.netlify.app/Perfect.mp3",
           },
         ],
       },
@@ -300,13 +304,30 @@ document.addEventListener("DOMContentLoaded", () => {
       if (category.Trending)
         song = song || category.Trending.find((item) => item.id === id);
     }
+
+    if (!song) {
+      console.error("Song not found with id:", id);
+      return;
+    }
+
     currentSongId = id;
     document.querySelector(".player-album-img img").src = song.img;
     document.querySelector(".player-song-info h6").textContent = song.nameMusic;
     document.querySelector(".player-song-info p").textContent = song.artist;
     audio.src = song.mp3;
-    audio.play().catch(() => {
-      Swal.fire("Thông báo", "Vui lòng nhấp để phát nhạc.", "info");
+
+    console.log("Playing song:", song.nameMusic, "by", song.artist);
+
+    audio.play().then(() => {
+      // Update play button state
+      const playBtn = document.querySelector(".play-btn");
+      if (playBtn) {
+        playBtn.querySelector("i").classList.remove("bi-play-fill");
+        playBtn.querySelector("i").classList.add("bi-pause-fill");
+      }
+    }).catch(() => {
+      // Không hiển thị thông báo lỗi nữa vì nhạc đã có thể phát được
+      console.log("Auto-play prevented by browser, waiting for user interaction");
     });
   };
 
@@ -317,9 +338,18 @@ document.addEventListener("DOMContentLoaded", () => {
   if (playBtn) {
     playBtn.addEventListener("click", () => {
       if (audio.paused) {
+        // Nếu chưa có src, phát bài đầu tiên
+        if (!audio.src || audio.src === "") {
+          playSong(1);
+          return;
+        }
+
         audio.play().then(() => {
           playBtn.querySelector("i").classList.remove("bi-play-fill");
           playBtn.querySelector("i").classList.add("bi-pause-fill");
+        }).catch(() => {
+          console.log("Play prevented by browser - trying first song");
+          playSong(1);
         });
       } else {
         audio.pause();
@@ -369,18 +399,56 @@ document.addEventListener("DOMContentLoaded", () => {
     const currentTime = document.querySelector(".current-time");
     const totalTime = document.querySelector(".total-time");
     const progressBar = document.querySelector(".progress-bar");
-    const currentMinutes = Math.floor(audio.currentTime / 60);
-    const currentSeconds = Math.floor(audio.currentTime % 60);
-    const totalMinutes = Math.floor(audio.duration / 60);
-    const totalSeconds = Math.floor(audio.duration % 60);
-    currentTime.textContent = `${currentMinutes}:${
-      currentSeconds < 10 ? "0" : ""
-    }${currentSeconds}`;
-    totalTime.textContent = `${totalMinutes}:${
-      totalSeconds < 10 ? "0" : ""
-    }${totalSeconds}`;
-    progressBar.style.width = `${(audio.currentTime / audio.duration) * 100}%`;
+
+    if (audio.duration && !isNaN(audio.duration)) {
+      const currentMinutes = Math.floor(audio.currentTime / 60);
+      const currentSeconds = Math.floor(audio.currentTime % 60);
+      const totalMinutes = Math.floor(audio.duration / 60);
+      const totalSeconds = Math.floor(audio.duration % 60);
+
+      if (currentTime) {
+        currentTime.textContent = `${currentMinutes}:${currentSeconds < 10 ? "0" : ""
+          }${currentSeconds}`;
+      }
+      if (totalTime) {
+        totalTime.textContent = `${totalMinutes}:${totalSeconds < 10 ? "0" : ""
+          }${totalSeconds}`;
+      }
+      if (progressBar) {
+        progressBar.style.width = `${(audio.currentTime / audio.duration) * 100}%`;
+      }
+    } else {
+      // Nếu duration chưa sẵn sàng, hiển thị 0:00
+      if (currentTime) currentTime.textContent = "0:00";
+      if (totalTime) totalTime.textContent = "0:00";
+      if (progressBar) progressBar.style.width = "0%";
+    }
   });
+
+  // Xử lý khi metadata được tải
+  audio.addEventListener("loadedmetadata", () => {
+    const totalTime = document.querySelector(".total-time");
+    if (totalTime && audio.duration && !isNaN(audio.duration)) {
+      const totalMinutes = Math.floor(audio.duration / 60);
+      const totalSeconds = Math.floor(audio.duration % 60);
+      totalTime.textContent = `${totalMinutes}:${totalSeconds < 10 ? "0" : ""
+        }${totalSeconds}`;
+    }
+  });
+
+  // Click progress bar để tua nhạc
+  const progressContainer = document.querySelector(".progress");
+  if (progressContainer) {
+    progressContainer.addEventListener("click", (e) => {
+      if (audio.duration) {
+        const rect = progressContainer.getBoundingClientRect();
+        const clickX = e.clientX - rect.left;
+        const width = rect.width;
+        const clickPercent = clickX / width;
+        audio.currentTime = clickPercent * audio.duration;
+      }
+    });
+  }
 
   // Tự động phát bài tiếp theo
   audio.addEventListener("ended", () => {
@@ -482,9 +550,9 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("unload", () => {
     audio.pause();
     audio.src = "";
-    if (playBtn) playBtn.removeEventListener("click", () => {});
-    if (prevBtn) prevBtn.removeEventListener("click", () => {});
-    if (nextBtn) nextBtn.removeEventListener("click", () => {});
+    if (playBtn) playBtn.removeEventListener("click", () => { });
+    if (prevBtn) prevBtn.removeEventListener("click", () => { });
+    if (nextBtn) nextBtn.removeEventListener("click", () => { });
   });
 });
 // Active link
